@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Monitor Zoom",
+  "version": "1.0.1",
+  "description": "Sets page zoom by monitor: one zoom level on the built-in screen, another on external monitors.",
+  "permissions": ["system.display", "storage"],
+  "background": { "service_worker": "background.js" },
+  "options_ui": { "page": "options.html", "open_in_tab": false },
+  "action": { "default_title": "Monitor Zoom", "default_popup": "options.html" }
+}
